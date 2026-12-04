@@ -26,4 +26,4 @@ Senior Product Leader and Product Builder based in Hong Kong. Scaling monetisati
 
 Product Strategy, Lifecycle Monetisation, Experimentation, AI-Native Delivery (SDD, Cursor), Platform Consolidation, Pricing and Packaging, Cross-Functional Leadership.
 
-Open to Senior PM, Lead PM, Director, and Product Builder conversations across Hong Kong and APAC.
+Open to Senior PM, Lead PM, Director, and Product Builder conversations across Hong Kong (Permanent Resident) and APAC.
